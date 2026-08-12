@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "827165245191",
+    "project_id": "hello-edb71",
+    "storage_bucket": "hello-edb71.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:827165245191:android:c30a9211c088f64910cfa2",
+        "android_client_info": {
+          "package_name": "com.commerce.e_commerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9b_PVVFO1ciWuDaI7kJMg1gcOXlKxa5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
